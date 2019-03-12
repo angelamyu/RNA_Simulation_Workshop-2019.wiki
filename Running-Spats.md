@@ -1,10 +1,9 @@
 ### Calculating reactivities from sequencing reads
 
-SHAPE-Seq sequencing reads will be processed by [[Spats | https://github.com/LucksLab/spats]] to obtain reactivities. 
+SHAPE-Seq sequencing reads will be processed by [[Spats | http://luckslab.github.io/spats/index.html]] to obtain reactivities. 
 
 We will calculate reactivities of the _E. coli_ 5S rRNA in this workshop. 
-1. Click on the 'PCManFM-Qt File Manager (File Manager)' icon in the bottom left-side of the screen, and the icon looks like a little blue cabinet. Go to Tutorials -> secondary-structures -> 5S_rRNA_Ecoli
-   - Full path is `/home/rnasim2016/Tutorials/secondary-structures/5S_rRNA_Ecoli`
+1. Click on the 'File Manager' icon in the bottom left-side of the screen. Go to Tutorials -> secondary-structures -> 5S_rRNA_Ecoli
 2. Create an empty configuration file: 
    - Click on the 'Tool' tab and then click on 'Open Terminal'
    - A terminal will open at the `5S_rRNA_Ecoli` folder
@@ -14,10 +13,12 @@ We will calculate reactivities of the _E. coli_ 5S rRNA in this workshop.
    - Double-click on 'spats.config'. This will open up the file in a text editor.
    - Edit the lines so the following variables are defined as the following: 
 
-     >cotrans=False  
-     >target=./5S.fa  
-     >r1=./data/17562-AD1AW-KEW1-5S-2p1-23FEB15-ATCACG_S1_L001_R1_001.fastq.gz  
-     >r2=./data/17562-AD1AW-KEW1-5S-2p1-23FEB15-ATCACG_S1_L001_R2_001.fastq.gz  
+     >cotrans = False  
+     >
+     >target = ./5S.fa  
+     >
+     >r1 = ./data/17562-AD1AW-KEW1-5S-2p1-23FEB15-ATCACG_S1_L001_R1_001.fastq.gz  
+     >r2 = ./data/17562-AD1AW-KEW1-5S-2p1-23FEB15-ATCACG_S1_L001_R2_001.fastq.gz  
       
      Be sure to remove the '#' at the beginning of the above four lines. 
      - cotrans is a variable to indicate whether or not we are looking at cotranscriptional SHAPE-Seq data
@@ -37,7 +38,7 @@ We will calculate reactivities of the _E. coli_ 5S rRNA in this workshop.
    - In the terminal, type `spats_tool dump run` and press `Enter`.
    - The output file '5S.csv' has now been generated.
 5. Double click on '5S.csv' in the File Manager
-   - You will notice 9 columns. For this workshop, we will use 3 of the columns: site, nt, and rho.
+   - You will notice 10 columns. For this workshop, we will use 3 of the columns: site, nt, and rho.
      - site = nucleotide number
      - nt = nucleotide sequence
      - rho = rho reactivity
