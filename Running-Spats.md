@@ -33,7 +33,6 @@ We will calculate reactivities of the _E. coli_ 5S rRNA in this workshop.
    - Output files also have been created:
      1. run.spats - contains the processed data that we will next output into a more readable format
      2. spats.log - contains the run log
-     3. spats.ipynb - This is still in development and we can ignore this file.
 4. Output reactivities:
    - In the terminal, type `spats_tool dump run` and press `Enter`.
    - The output file '5S.csv' has now been generated.
